@@ -1,5 +1,3 @@
-# AVENS
-
 **AVENS** (**A**erial **VE**hicle **N**etwork **S**imulator) is part of a research project that aims to provide a simulation test bed for virtual experiments of network coverage and connectivity among Unmaned Aerial Vehicles (UAVs) flying in cooperation or sharing the same airspace. This is achieved by integrating LARISSA, X-Plane Flight Simulator and OMNeT++ Network Simulator.
 
 [LARISSA](http://www.lsec.icmc.usp.br/larissa) (**L**ayered **AR**chitecture model for **I**nterconnection of **S**ystem**S** in u**A**sis) is an architecture model for Unmanned Aerial Systems (UASs) based on information obtained from both manned and unmanned aerial vehicles specialists and from this field study documents and papers.
